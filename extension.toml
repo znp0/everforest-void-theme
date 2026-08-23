@@ -1,0 +1,7 @@
+id = "everforest-void-theme"
+name = "Everforest Void Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["NguyenXuanVinh <github.com/0x6e697678>"]
+description = "A darker Everforest"
+repository = "https://github.com/0x6e697678/everforest-void-theme"
